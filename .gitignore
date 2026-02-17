@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+mlruns/
+models/
+*.db
+.DS_Store
